@@ -8,4 +8,5 @@ ROM download：<br>
 [Official Version ROM](https://github.com/qizhiwoniu/GamePad/tree/idea/Program%20Code/Official%20Version)<br>
 ***
 
+Updata：2024.08.09 12:13
 
