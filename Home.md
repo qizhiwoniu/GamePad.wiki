@@ -7,6 +7,7 @@ ROM download：<br>
 [Development board ROM](https://github.com/qizhiwoniu/GamePad/tree/idea/Program%20Code/Development%20board)<br>
 [Official Version ROM](https://github.com/qizhiwoniu/GamePad/tree/idea/Program%20Code/Official%20Version)<br>
 ***
-
-Updata：2024.08.09 12:13
+[System code description](https://github.com/qizhiwoniu/GamePad/wiki/System-description)<br>
+***
+Updata：2024.08.14 14:40
 
