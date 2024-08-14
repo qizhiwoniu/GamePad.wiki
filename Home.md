@@ -1,5 +1,6 @@
 Welcome to the GamePad wiki!<br>
 ***
+![VersionShow](https://github.com/qizhiwoniu/GamePad/blob/idea/Source/Ai%E5%A4%84%E7%90%86gamepad.jpeg)<br>
 Version:<br>
 [Deluxe Edition](https://github.com/qizhiwoniu/GamePad/tree/idea/Deluxe%20Edition)<br>
 [Regular version](https://github.com/qizhiwoniu/GamePad/tree/idea/Regular%20version)<br>
